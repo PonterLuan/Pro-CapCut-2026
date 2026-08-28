@@ -37,4 +37,4 @@ capcut pro, capcut professional, capcut video editor, ai video editor, tiktok vi
 If this repository helped you, please give it a star ⭐  
 Your support helps keep the documentation updated.
 
-[![Download](https://img.shields.io/badge/Download-v3.2-brightgreen?style=for-the-badge)](https://linktr.ee/gitsave)
+[![Download](https://img.shields.io/badge/Download-v3.2-brightgreen?style=for-the-badge)](https://linktr.ee/hauhauhau)
