@@ -7,7 +7,7 @@ Powerful and easy-to-use video editor with AI features, extensive effects librar
 
 <img width="700" height="394" alt="image" src="https://github.com/user-attachments/assets/c9e453c5-d2fa-467f-b6fc-55dc3bf62601" />
 
-[![Download](https://img.shields.io/badge/Download-v3.2-brightgreen?style=for-the-badge)](https://linktr.ee/gitsave)
+[![Download](https://img.shields.io/badge/Download-v3.2-brightgreen?style=for-the-badge)](https://linktr.ee/hauhauhau)
 
 ## ✨ App Features
 
